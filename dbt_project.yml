@@ -37,22 +37,9 @@ clean-targets:         # directories to be removed by `dbt clean`
 
 models:
   DBT:
-    orders:
-      customers:
-        schema: L2_PROCESSING
-      lineitems:
-        schema: L2_PROCESSING
-      orders_cust_total:
-        schema: L3_PROCESSING
-        materialized: table
-    EMP:
-      EMP_DETAILS:
-        schema: COMP_INT
-      EMP_DEPT:
-        schema: COMP_INT
-      EMP_LOCATION:
-        schema: COMP_INT
-      EMP_SAL:
-        schema: COMP_RPT
-        materialized: table
+    CDOS:
+      +schema: CLEANED
+      incr_customers:
+        +materialized: table
+        +transient: false
 

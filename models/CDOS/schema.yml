@@ -1,0 +1,11 @@
+version: 2
+
+sources:
+  - name: snowflake_source
+    schema: RAW
+    description: snowflake staging layer
+
+    tables:
+      - name: STG_CUSTOMERS
+        description: customer staging data
+
