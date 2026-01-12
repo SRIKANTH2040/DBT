@@ -1,0 +1,7 @@
+sources:
+  - name: landing
+    database: DBT
+    schema: RAW
+    tables:
+      - name: cust
+        identifier: STG_CUSTOMERS

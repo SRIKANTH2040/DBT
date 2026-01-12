@@ -4,6 +4,6 @@
 
 with sources as
      (select CUSTOMERID,FIRSTNAME,LASTNAME,EMAIL,PHONE,ADDRESS,CITY,STATE,ZIPCODE,UPDATED_AT
-    from {{ source('snowflake_source','STG_CUSTOMERS')}}
+    from {{ source('landing','cust')}}
 )
 select * from sources
